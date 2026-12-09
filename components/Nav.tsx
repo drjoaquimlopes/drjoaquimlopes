@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { navLinks } from "@/lib/site";
+import { navLinks, site } from "@/lib/site";
 import { SocialLinks } from "./SocialLinks";
 
 function isActive(pathname: string, href: string): boolean {
@@ -78,12 +78,10 @@ export function Nav() {
           className="shrink-0 transition-transform duration-300 ease-out active:scale-95"
         >
           <Image
-            src="/assets/images/logo/logo.png"
-            alt="Dr. Joaquim Lopes"
-            width={280}
-            height={96}
+            {...site.images.logo}
+            alt={site.images.logo.alt}
+            unoptimized
             loading="eager"
-            sizes="(min-width: 1024px) 280px, 164px"
             className={`w-auto object-contain transition-[height] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
               scrolled ? "h-11 lg:h-[60px]" : "h-[56px] lg:h-24"
             }`}

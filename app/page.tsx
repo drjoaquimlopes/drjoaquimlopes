@@ -145,16 +145,14 @@ export default function HomePage() {
 
             {/* Uma única imagem responsiva evita baixar a versão escondida no celular. */}
             <div className="anim-fade-up mb-7 mt-7 lg:absolute lg:inset-y-0 lg:right-0 lg:m-0 lg:flex lg:w-[calc(47.5%_-_1.9rem)] lg:items-center lg:justify-center">
-              <div className="group h-[240px] overflow-hidden rounded-[20px] shadow-[0_16px_48px_rgba(86,105,122,0.2)] sm:h-[360px] lg:h-[540px] lg:w-[420px] lg:max-w-full lg:rounded-[32px] lg:shadow-photo lg:transition-transform lg:duration-700 lg:hover:-translate-y-1.5">
+              <div className="group mx-auto h-[clamp(260px,76vw,400px)] w-full max-w-[560px] overflow-hidden rounded-[20px] shadow-[0_16px_48px_rgba(86,105,122,0.2)] lg:h-[540px] lg:w-[420px] lg:max-w-full lg:rounded-[32px] lg:shadow-photo lg:transition-transform lg:duration-700 lg:hover:-translate-y-1.5">
                 <Image
-                  src="/assets/images/dr/home-1.jpg"
-                  alt="Dr. Joaquim Lopes, ortopedista em São Paulo especialista em joelho"
-                  width={520}
-                  height={540}
+                  {...site.images.homePortrait}
+                  alt={site.images.homePortrait.alt}
                   priority
                   fetchPriority="high"
-                  sizes="(min-width: 1024px) 420px, (min-width: 640px) calc(100vw - 64px), calc(100vw - 40px)"
-                  className="h-full w-full object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+                  sizes="(min-width: 1024px) 420px, (min-width: 624px) 560px, calc(100vw - 40px)"
+                  className="h-full w-full object-cover object-[center_15%] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04] lg:object-center"
                 />
               </div>
             </div>
@@ -313,10 +311,10 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-[1120px] items-center gap-14 lg:grid-cols-2 lg:gap-20">
           <div className="reveal reveal-left group h-[300px] overflow-hidden rounded-[20px] shadow-hover sm:h-[440px] lg:h-[500px]">
             <Image
-              src="/assets/images/dr/home-2.jpg"
-              alt="Dr. Joaquim Lopes em atendimento"
-              width={560}
-              height={500}
+              src="/assets/images/dr/home-1.jpg"
+              alt="Dr. Joaquim Lopes de jaleco"
+              width={840}
+              height={1040}
               sizes="(min-width: 1024px) 50vw, calc(100vw - 40px)"
               className="h-full w-full object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
             />

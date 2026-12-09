@@ -9,6 +9,26 @@ export const site = {
   specialtyShort: "Especialista em Cirurgia do Joelho",
   url: "https://www.drjoaquimlopes.com.br",
   locale: "pt_BR",
+  images: {
+    logo: {
+      src: "/assets/images/logo/logo-nitida.webp",
+      width: 280,
+      height: 96,
+      alt: "Dr. Joaquim Lopes",
+    },
+    homePortrait: {
+      src: "/assets/images/dr/joaquim-lopes-retrato.webp",
+      width: 1284,
+      height: 1242,
+      alt: "Retrato do Dr. Joaquim Lopes, ortopedista especialista em joelho",
+    },
+    aboutPortrait: {
+      src: "/assets/images/dr/joaquim-lopes-estudio.webp",
+      width: 1200,
+      height: 1600,
+      alt: "Dr. Joaquim Lopes de terno no estúdio do programa Manhã Melhor",
+    },
+  },
   crm: "CRM-SP 171205",
   rqe: "RQE 113362",
   crmRqe: "CRM-SP 171205 / RQE 113362",

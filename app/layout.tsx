@@ -51,10 +51,10 @@ export const metadata: Metadata = {
       "Ortopedista especialista em joelho e medicina esportiva, com atendimento na Vila Nova Conceição, Higienópolis e Jardins, em São Paulo.",
     images: [
       {
-        url: "/assets/images/dr/1.jpg",
-        width: 1200,
-        height: 800,
-        alt: "Dr. Joaquim Lopes, ortopedista especialista em joelho",
+        url: site.images.homePortrait.src,
+        width: site.images.homePortrait.width,
+        height: site.images.homePortrait.height,
+        alt: site.images.homePortrait.alt,
       },
     ],
   },

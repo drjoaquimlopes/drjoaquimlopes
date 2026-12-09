@@ -5,8 +5,8 @@
 import { site } from "./site";
 import { locations, type Location } from "./locations";
 
-const ORTHO_IMG = `${site.url}/assets/images/dr/home-1.jpg`;
-const LOGO_IMG = `${site.url}/assets/images/logo/logo.png`;
+const ORTHO_IMG = `${site.url}${site.images.homePortrait.src}`;
+const LOGO_IMG = `${site.url}${site.images.logo.src}`;
 const PRIMARY_LOCATION = locations.find((location) => location.primary) ?? locations[0];
 
 function clinicNode(loc: Location) {

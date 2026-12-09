@@ -17,11 +17,9 @@ export function Footer() {
           <div>
             <Link href="/" className="mb-3 block">
               <Image
-                src="/assets/images/logo/logo.png"
-                alt="Dr. Joaquim Lopes"
-                width={280}
-                height={96}
-                sizes="(min-width: 1024px) 233px, 187px"
+                {...site.images.logo}
+                alt={site.images.logo.alt}
+                unoptimized
                 className="h-16 w-auto object-contain brightness-0 invert lg:h-20"
               />
             </Link>

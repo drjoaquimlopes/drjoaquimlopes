@@ -39,10 +39,10 @@ export const metadata: Metadata = {
     description: profileDescription,
     images: [
       {
-        url: "/assets/images/dr/fellow-1.jpg",
-        width: 1200,
-        height: 800,
-        alt: "Dr. Joaquim Lopes, ortopedista especialista em joelho",
+        url: site.images.aboutPortrait.src,
+        width: site.images.aboutPortrait.width,
+        height: site.images.aboutPortrait.height,
+        alt: site.images.aboutPortrait.alt,
       },
     ],
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sobre o Dr. Joaquim Lopes | Ortopedista em São Paulo",
     description: profileDescription,
-    images: ["/assets/images/dr/fellow-1.jpg"],
+    images: [site.images.aboutPortrait.src],
   },
 };
 
@@ -108,7 +108,7 @@ const profileJsonLd = {
     medicalSpecialty: ["Orthopedic", "SportsMedicine"],
     description:
       "Ortopedista especializado em Cirurgia do Joelho e Medicina Esportiva, com formação pela Santa Casa de São Paulo e Fellow internacional pelo Myongji Hospital em Seul, Coreia do Sul.",
-    image: `${site.url}/assets/images/dr/sobre-1.jpg`,
+    image: `${site.url}${site.images.aboutPortrait.src}`,
     identifier: { "@type": "PropertyValue", name: "CRM-SP", value: "171205" },
   },
 };
@@ -137,16 +137,14 @@ export default function SobrePage() {
       <section className="px-5 py-20 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-[1120px] items-start gap-12 lg:grid-cols-2 lg:gap-20">
           {/* Foto */}
-          <div className="reveal h-[280px] overflow-hidden rounded-[18px] shadow-hover sm:h-[440px] lg:sticky lg:top-24 lg:h-[560px]">
+          <div className="reveal mx-auto h-[clamp(300px,104vw,460px)] w-full max-w-[560px] overflow-hidden rounded-[18px] shadow-hover lg:sticky lg:top-24 lg:h-[560px] lg:max-w-none">
             <Image
-              src="/assets/images/dr/sobre-1.jpg"
-              alt="Dr. Joaquim Lopes"
-              width={560}
-              height={560}
+              {...site.images.aboutPortrait}
+              alt={site.images.aboutPortrait.alt}
               loading="eager"
               fetchPriority="high"
-              sizes="(min-width: 1216px) 520px, (min-width: 1024px) calc((100vw - 176px) / 2), (min-width: 768px) calc(100vw - 96px), calc(100vw - 40px)"
-              className="h-full w-full object-cover object-top"
+              sizes="(min-width: 1216px) 520px, (min-width: 1024px) calc((100vw - 176px) / 2), (min-width: 600px) 560px, calc(100vw - 40px)"
+              className="h-full w-full object-cover object-[center_12%]"
             />
           </div>
 
