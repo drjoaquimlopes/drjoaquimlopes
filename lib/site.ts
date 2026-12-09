@@ -23,9 +23,9 @@ export const site = {
       alt: "Retrato do Dr. Joaquim Lopes, ortopedista especialista em joelho",
     },
     aboutPortrait: {
-      src: "/assets/images/dr/joaquim-lopes-estudio-manha.webp",
-      width: 1086,
-      height: 1448,
+      src: "/assets/images/dr/joaquim-lopes-estudio-retrato.webp",
+      width: 970,
+      height: 1164,
       alt: "Dr. Joaquim Lopes de terno no estúdio do programa Manhã Melhor",
     },
   },

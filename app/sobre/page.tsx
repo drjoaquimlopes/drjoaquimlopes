@@ -137,14 +137,14 @@ export default function SobrePage() {
       <section className="px-5 py-20 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-[1120px] items-start gap-12 lg:grid-cols-2 lg:gap-20">
           {/* Foto */}
-          <div className="reveal mx-auto h-[clamp(300px,104vw,460px)] w-full max-w-[560px] overflow-hidden rounded-[18px] shadow-hover lg:sticky lg:top-24 lg:h-[560px] lg:max-w-none">
+          <div className="reveal mx-auto aspect-[5/6] w-full max-w-[460px] overflow-hidden rounded-[18px] shadow-hover lg:sticky lg:top-24 lg:max-w-none">
             <Image
               {...site.images.aboutPortrait}
               alt={site.images.aboutPortrait.alt}
+              unoptimized
               loading="eager"
               fetchPriority="high"
-              sizes="(min-width: 1216px) 520px, (min-width: 1024px) calc((100vw - 176px) / 2), (min-width: 600px) 560px, calc(100vw - 40px)"
-              className="h-full w-full object-cover object-[center_12%]"
+              className="h-full w-full object-cover"
             />
           </div>
 
