@@ -11,7 +11,7 @@ export const site = {
   locale: "pt_BR",
   images: {
     logo: {
-      src: "/assets/images/logo/logo-nitida.webp",
+      src: "/assets/images/logo/logo-oficial-horizontal.png",
       width: 280,
       height: 96,
       alt: "Dr. Joaquim Lopes",
